@@ -8,6 +8,10 @@ public class Player : MonoBehaviour
     [SerializeField] private GameController _gameController;
     // Add member variables to store references to this GameObject's 
     //      Rigidbody, Animator, and SpriteRenderer.
+    private Rigidbody rigBod;
+    private Animator animator;
+    private SpriteRenderer spriteRenderer; 
+
     [SerializeField] private float _speed;
     [SerializeField] private float _jump;
 
@@ -19,6 +23,10 @@ public class Player : MonoBehaviour
         // Detect input to move player left/right, jump, and kick
         // Change character facing with SpriteRenderer.flipX value
         // Set animation parameters 
+    void Update()
+    {
+        
+    }
 
     // ------------------------------------------------------------------------
     private void Kick()
